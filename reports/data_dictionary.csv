@@ -1,0 +1,14 @@
+variable,type,unit,allowed values,description
+timestamp,datetime,date and time,Oct to Dec 2025,When the connection happened
+src_ip,text,IPv4 address,valid IPv4,Sender address
+dst_ip,text,IPv4 address,valid IPv4,Receiver address
+src_port,integer,port number,0 to 65535,Sender port
+dst_port,integer,port number,0 to 65535,Receiver port (service being used)
+protocol,category,none,"ICMP, TCP, UDP",Network protocol
+bytes_sent,integer,bytes,0 or more,Data sent
+bytes_received,integer,bytes,0 or more,Data received
+user_agent,category,none,13 values,Client software that made the request
+url,text,none,web address or empty,Requested web address
+is_internal_traffic,boolean,none,"True, False",Traffic inside the company network
+label,integer (target),none,"0 = benign, 1 = attack",What I predict
+attack_type,category,none,"benign, brute-force, c2, command-injection, credential-stuffing, ddos, exploit-attempt, port-scan, sql-injection, xss",Kind of attack (not used as a feature)
