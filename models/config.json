@@ -1,0 +1,59 @@
+{
+  "config": {
+    "seed": 42,
+    "test_size": 0.2,
+    "max_false_positive_rate": 0.05,
+    "min_attack_recall": 0.6,
+    "cost_missed_attack_usd": 5000,
+    "cost_review_alert_usd": 10
+  },
+  "features": [
+    "client",
+    "dst_port_group",
+    "src_port",
+    "log_bytes_sent",
+    "sent_share",
+    "src_port_is_low",
+    "log_total_bytes",
+    "is_internal"
+  ],
+  "selected_model": "XGBoost",
+  "threshold": 0.06799798458814621,
+  "best_params": {
+    "Logistic Regression": {
+      "model__C": 10
+    },
+    "Decision Tree": {
+      "model__max_depth": 8,
+      "model__min_samples_leaf": 5
+    },
+    "Random Forest": {
+      "model__max_depth": null,
+      "model__max_features": 0.5,
+      "model__min_samples_leaf": 2
+    },
+    "XGBoost": {
+      "model__learning_rate": 0.1,
+      "model__max_depth": 4,
+      "model__n_estimators": 300,
+      "model__scale_pos_weight": 1
+    },
+    "Hist Gradient Boosting": {
+      "model__class_weight": null,
+      "model__learning_rate": 0.03,
+      "model__max_leaf_nodes": 15
+    },
+    "SVM": {
+      "model__C": 5,
+      "model__gamma": 0.05
+    }
+  },
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1"
+  }
+}
